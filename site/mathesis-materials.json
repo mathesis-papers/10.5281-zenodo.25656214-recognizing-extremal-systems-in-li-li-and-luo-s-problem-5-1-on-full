@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/",
+  "slides": [],
+  "version": 3,
+  "visualizations": [],
+  "work": "li-li-luo-full-projective-character-spectrum"
+}

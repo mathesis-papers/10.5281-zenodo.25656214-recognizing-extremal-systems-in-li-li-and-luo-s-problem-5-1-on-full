@@ -1,0 +1,23 @@
+{
+  "id": "li-li-luo-full-projective-character-spectrum",
+  "revision": 3,
+  "problem_ids": [
+    "li-li-luo-full-projective-character-spectrum"
+  ],
+  "topic": "Li, Li, and Luo Problem 5.1 and Conjecture 1 on full projective character spectra",
+  "title": "Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend the arbitrary-field solution of Li, Li, and Luo's Conjecture 1 and Problem 5.1 (arXiv:2610.42006v1, pp. 9 and 24) in the Gemini-produced manuscript posted by Ximing Wang on 30 November 2026 (Theorem 2.2). Over any field, a spanning multiset of n projective points of rank k with a full codimension-r character spectrum exists exactly when n-r+1 < 2^(k-r+1), for 1 ≤ r ≤ k ≤ n. At the largest such size, put d=k-r. We prove that the d+1 characters n-r+1-2^i for 0 ≤ i ≤ d force fullness and a basis with r unit weights and one weight 2^i for each 1 ≤ i ≤ d. For positive d, rank descent identifies a heaviest point whose removal preserves the test. For d ≥ 2 each prescribed character is indispensable.",
+  "summary": "At maximum size n = r + 2^(k−r+1) − 2, a spanning projective multiset of rank k over any field has a full codimension-r character spectrum exactly when it realizes the k−r+1 values n−r+1−2^i for 0 ≤ i ≤ k−r. These values force a weighted basis. For k−r ≥ 2 none can be omitted. This extends the existence criterion in the Gemini-produced manuscript posted by Ximing Wang (2026).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/f199baf2b08d99dcdd90af738c76e1e9272a2363/D5/S3/Geometry/FiniteGeometry/LiFullCharacter/FullSpectrumBound.lean"
+}

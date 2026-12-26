@@ -1,0 +1,316 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite projective geometry; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Recognizing extremal systems in Li, Li, and Luo's\\
+Problem 5.1 on full character spectra}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the arbitrary-field solution of Li, Li, and Luo's Conjecture~1 and Problem~5.1
+(arXiv:2610.42006v1, pp.~9 and 24) in the Gemini-produced manuscript
+posted by Ximing Wang on 30 November 2026 \cite[Theorem~2.2]{G}.
+Over any field, a spanning multiset of $n$ projective points of rank $k$
+with a full codimension-$r$ character spectrum exists exactly when
+$n-r+1<2^{k-r+1}$, for $1\le r\le k\le n$.
+At the largest such size, put $d=k-r$.
+We prove that the $d+1$ characters $n-r+1-2^i$ for $0\le i\le d$
+force fullness and a basis with $r$ unit weights and one weight $2^i$
+for each $1\le i\le d$.
+For $d>0$, rank descent identifies a heaviest point whose removal preserves the test.
+For $d\ge2$ each prescribed character is indispensable.
+\end{abstract}
+
+\section{The full spectrum problem}
+Let $E$ be a $k$-dimensional vector space over a field $K$.
+A projective $[n,k]$ system is a multiset of $n$ one-dimensional subspaces
+of $E$ (points) spanning $E$. The character of a flat is the number of
+point occurrences in its underlying vector subspace. For $1\le r\le k$,
+a system is $r$-FCS if the characters of the $(k-r)$-dimensional
+subspaces fill $\{0,\ldots,n-r\}$. The zero subspace represents the
+empty flat. Over $\mathbb F_q$, for $q$ a prime power, this is
+\cite[Definition~1.1, p.~3]{LLL}.
+
+Li, Li, and Luo write in Conjecture~1 \cite[p.~9]{LLL},
+\lq\lq Let $1\le r\le k\le n$. An $r$-FCS projective $[n,k]$ system exists
+if and only if $n-r+1<2^{k-r+1}$.'' They ask in Problem~5.1
+\cite[p.~24]{LLL},
+\begin{quote}
+\lq\lq Prove or disprove Conjecture~1 in the remaining range
+$2\le r\le k-2$. Equivalently, determine whether an $r$-FCS projective
+system of rank $k$ and total multiplicity $n$ can exist when
+$n-r+1\ge 2^{k-r+1}$. In particular, can such a system exist outside
+the common-flat configuration described in Proposition~3.3?''
+\end{quote}
+No such system exists. Li, Li, and Luo proved necessity when all
+characters are realized by hyperplanes of one projective $(k-r)$-flat
+carrying $n-r+1$ occurrences, and separately for $(k,r)=(4,2)$
+\cite[Proposition~3.3 and Remark~3.4, pp.~9--10]{LLL}.
+
+The Gemini-produced manuscript posted by Ximing Wang
+\cite[Theorems~2.1 and 2.2, \S5.4]{G} proves the criterion over any
+field by bounding the weight of a system satisfying an interval covering condition.
+Zixuan He \cite[Theorem~1 and Lemma~2, pp.~2--4]{H} gives a finite-field
+proof using intervals of subcode support sizes.
+We ask which characters suffice at the largest admissible
+size. When $(n,k,r)=(8,4,2)$, the values $6,5,3$
+alone force all seven characters and weights $1,1,2,4$ on a basis.
+
+For $r=1$, the proof of Alderson's Lemma~3.11 \cite[p.~22]{A}
+intersects hyperplanes of characters $n-2^i$ for $0\le i\le k-2$.
+In higher codimension an intersection may lose several dimensions.
+We restore all but one by adjoining independent occurrences, as in the
+hyperplane lifting argument of \cite[Lemma~3.1]{G}. Keeping track of
+the mass needed at each step gives the test in Theorem~\ref{unique}.
+
+\section{Descent by one dimension}
+\begin{theorem}\label{thm:main}
+Let $x_1,\ldots,x_n$ span a vector space $E$ of dimension $k$ over
+any field, and let $0\le r\le k$ be an integer. Suppose that for each
+integer $0\le m\le n-r$ there is a subspace of dimension $k-r$
+containing exactly $m$ members of the family, counted by index.
+Then $n-r+1<2^{k-r+1}$.
+\end{theorem}
+\begin{proof}
+Write $N=n-r$, $d=k-r$ and define the mass $w(U)=|\{i:x_i\in U\}|$ for $U\le E$.
+As in the interval bound of \cite[p.~2, (1)]{LLL}, the images of the
+occurrences outside $U$ span $E/U$, so
+\begin{equation}\label{eq:rank}
+  w(U)\le n-k+\dim U.
+\end{equation}
+Call $U$ supported if the occurrences in $U$ span it. Choose a
+$d$-dimensional $H$ with $w(H)=N$. The span of its occurrences still
+has mass $N$, hence dimension at least $N-n+k=d$ by \eqref{eq:rank}.
+Thus $H$ is supported.
+
+Let $V\le H$ be supported with $e=\dim V>0$ and $m=w(V)$.
+Take any $d$-dimensional $F$ of mass $f<m$.
+Then $V\not\subseteq F$, so $h=\dim(V\cap F)\le e-1$.
+Counting indices in the union and applying \eqref{eq:rank} to the sum gives
+\[
+ m+f-w(V\cap F)\le w(V+F)\le n-k+e+d-h=N+e-h.
+\]
+Let $W$ be the span of the occurrences in $V\cap F$, of dimension
+$a\le h$. It retains the whole mass of the intersection.
+While the current span has dimension below $e-1$, some occurrence
+in $V$ lies outside it since $V$ is supported. Adjoining that occurrence
+increases dimension by one and mass by at least one. After $e-1-a$
+steps we have a supported hyperplane $V'$ of $V$ with
+\begin{equation}\label{eq:step}
+ w(V')\ge w(V\cap F)+e-1-a\ge m+f-N-1+h-a\ge m+f-N-1.
+\end{equation}
+
+Since $1\le e\le m\le N$, fullness allows us to take $f=m-1$.
+The shifted deficit $D(U)=N+2-w(U)$ then satisfies $D(V')\le 2D(V)$.
+Starting from $D(H)=2$, after $d$ steps we reach the zero subspace.
+A subspace of mass zero excludes every zero vector from the family.
+Hence $N+2=D(\{0\})\le 2^{d+1}$, also when $d=0$.
+\end{proof}
+
+\section{Attaining the bound}
+The following criterion is \cite[Theorem~2.2]{G} and, over finite
+fields, \cite[Theorem~1, p.~2]{H}. Li, Li, and Luo settle $r=k-1$
+\cite[Theorem~1.2(ii), pp.~3, 11--12]{LLL} and $r=k$ \cite[p.~8]{LLL}
+over finite fields. The finite-field hyperplane case is Alderson's full weight
+spectrum theorem \cite[Corollary~3.12, p.~22]{A}.
+\begin{corollary}\label{exist}
+Over any field and for integers $1\le r\le k\le n$, a spanning multiset
+of $n$ points in projective dimension $k-1$ attaining every multiplicity
+sum $0,\ldots,n-r$ on codimension-$r$ flats exists if and only if
+$n-r+1<2^{k-r+1}$.
+\end{corollary}
+\begin{proof}
+Choose one nonzero representative per occurrence and apply
+Theorem~\ref{thm:main} for necessity.
+For sufficiency we use the direct sum of Li, Li, and Luo
+\cite[Theorem~1.2(i) and Proposition~3.2, pp.~3, 8--9]{LLL}.
+Both \cite[\S4]{G} and \cite[\S2.3, p.~4]{H} use subset sums on a basis.
+We follow He's recursion, which works over every field.
+
+Put $b=k-r+1$ and $s=n-r+1$. For $b\le s<2^b$ choose $b$ positive
+integers of sum $s$ whose subset sums fill $[0,s]\cap\mathbb Z$.
+Indeed, for $b=1$ take $1$. Otherwise put $t=\min(s-1,2^{b-1}-1)$.
+Since $b-1\le t<2^{b-1}$, induction gives $b-1$ weights of sum $t$.
+Appending $s-t$ works because $1\le s-t\le t+1$, so the integer
+intervals $[0,t]$ and $[s-t,s]$ leave no gap.
+
+Give the first $b$ points of a basis these weights and the remaining
+$r-1$ points weight one. For $0\le m\le s-1$ choose a subset of the
+first $b$ of sum $m$. On the span of the first $b$ basis vectors define
+a linear form taking value zero on the chosen vectors and one
+on the others. It is nonzero, so its kernel has dimension $b-1=k-r$.
+The kernel misses all added points and has mass $m$.
+\end{proof}
+
+For a prime power $q$, let $L_r(n,k,q)$ be the maximum number of distinct
+characters on codimension-$r$ flats among rank-$k$ systems over
+$\mathbb F_q$ of size at most $n$ \cite[pp.~2--3]{LLL}.
+As Li, Li, and Luo observe \cite[p.~3]{LLL}, a system of size $t\le n$
+has at most $t-r+1$ values by \eqref{eq:rank}. Equality with $n-r+1$
+forces $t=n$ and fullness. Conversely a full size-$n$ system attains
+equality. Thus $L_r(n,k,q)=n-r+1$ exactly in the range of
+Corollary~\ref{exist}, as in \cite[Corollary~3, p.~5]{H}.
+\section{Recognizing the largest full systems}
+For finite fields and $d=k-r=1$, the full systems at maximum size
+already have the basis profile below by Li, Li, and Luo
+\cite[Proposition~3.6, pp.~11--12]{LLL} with three distinct values
+and minimum cost $k+1$. For $d=0$ see \cite[p.~8]{LLL}.
+For $r=1$ over $\mathbb F_2$, the endpoint classification is the
+uniqueness theorem of Haily and Harzalla \cite[Proposition~3 and
+Theorem~4, p.~82]{HH}. Indeed, use the occurrences as generator
+columns. A nonzero linear form gives a word whose zeros occur
+precisely at columns in its kernel \cite[p.~19]{A}.
+At length $2^k-1$,
+fullness means that the $2^k$ words have distinct weights, including zero.
+The unique code up to coordinate permutation has disjoint generator
+rows of weights $2^i$ for $0\le i<k$, so its columns
+give precisely that weighted basis up to a change of coordinates.
+
+\begin{theorem}\label{unique}
+Let $1\le r\le k$ be integers, $d=k-r$, $n=r+2^{d+1}-2$ and $N=n-r$.
+For a spanning multiset of $n$ projective points in dimension $k-1$
+over any field, the following conditions are equivalent.
+\begin{enumerate}
+\item Every integer from $0$ to $N$ occurs as the sum of multiplicities
+on a codimension-$r$ flat.
+\item Each of the $d+1$ numbers $c_i=N+1-2^i$ for $0\le i\le d$
+occurs as such a sum.
+\item The support consists of the lines of a vector basis, with $r$
+unit weights and one weight $2^i$ for each $1\le i\le d$.
+\end{enumerate}
+For $d\ge2$ and each $0\le i\le d$, over every field there is such
+a spanning multiset missing $c_i$ and realizing $c_j$ for all $j\ne i$,
+$0\le j\le d$.
+\end{theorem}
+\begin{proof}
+Fullness gives the prescribed values. The basis profile gives fullness
+by the construction in Corollary~\ref{exist}, since $2^0,\ldots,2^d$
+give every subset sum from $0$ to $2^{d+1}-1$.
+
+Suppose now that all the $c_i$ occur. We prove the basis profile by
+induction on $d$. When $d=0$, the $n=k$ occurrences span and form a
+basis. For $d>0$ put $M=2^d$, so $N=2M-2$.
+The first $d$ values generalize Alderson's choice
+\cite[proof of Lemma~3.11, p.~22]{A}. The last will force a direct sum. Start with a $d$-space $V_0$ of
+mass $c_0=N$, supported by \eqref{eq:rank}. After $i$ steps we claim
+a supported $(d-i)$-space $V_i$ of mass at least $N+2-2^{i+1}$.
+This holds at $i=0$. For $i<d-1$ the bound is strictly greater than
+$c_{i+1}$, so using $f=c_{i+1}$ in \eqref{eq:step} gives
+\[
+ w(V_{i+1})\ge (N+2-2^{i+1})+(N+1-2^{i+1})-N-1
+              = N+2-2^{i+2}.
+\]
+Thus the one-dimensional subspace $P=V_{d-1}$ has weight at least $M$.
+
+A $d$-space $F$ of mass $c_d=M-1$ misses $P$.
+By \eqref{eq:rank},
+\[
+  2M-1\le w(P)+w(F)\le w(P+F)\le N+1=2M-1.
+\]
+Hence $w(P)=M$ and every occurrence in $P+F$ lies on $P$ or in $F$.
+The remaining $r-1$ occurrences project to a basis of the quotient
+by $P+F$ since they span it. Together with $F$ their representatives
+span a complement $B$ of $P$ containing every occurrence off $P$.
+
+Every $d$-space $U$ of mass at least $M$ contains $P$, since otherwise
+$w(U+P)\ge 2M>N+1$. For $0\le i<d$ we have $c_i\ge M$.
+A witness $U$ for $c_i$ therefore splits as $P\oplus(U\cap B)$,
+and $U\cap B$ has dimension $d-1$ and mass
+\[
+ c_i-M=(M-2)+1-2^i.
+\]
+The remaining points span $B$, have total weight $r+M-2$ and pass
+exactly the required test in rank $k-1$ and codimension $r$.
+Induction gives the profile after we restore $P$.
+
+\smallskip
+\noindent\emph{Why each value is needed.}
+Let $d\ge2$. Begin with the classified basis and set aside $r-1$
+unit points. The other $d+1$ basis points have weights $1,2,4,\ldots,M$.
+To realize $c_j$ it suffices to exclude weight $2^j$ from these points
+by a kernel as in Corollary~\ref{exist}, also missing the set-aside points.
+
+To omit $c_0$, replace $1,2,4$ by $2,2,3$. We can still exclude $2$
+and $4=2+2$ and all larger powers. Every $d$-space misses at least
+$r$ basis points, of total weight at least $r+1$, so $c_0$ is absent.
+For $0<i<d$, put $a=2^i$ and replace $a,2a$ by $a+1,2a-1$.
+The value $2a$ is still a subset sum via $(2a-1)+1$.
+A flat of character $c_i$ would miss weight $r-1+a$.
+If it misses a point of weight at least $a+1$, it misses at least
+$r-1$ other basis points and exceeds this total.
+If it misses only lighter points, their combined weight is at most
+$(r-1)+(a-1)$.
+
+Finally, to omit $c_d$, let $p,x$ represent the basis points of
+weights $M,2$, respectively. Move one occurrence from $Kx$ to
+$K(x+p)$, where $K$ is the ground field. Witnesses for $c_j$ with
+$j<d$ contain $Kp$ and hence contain both of these lines or neither.
+Their masses are unchanged. A $d$-space avoiding $Kp$ can contain
+at most one of the two lines. Modulo $Kp$ the two alternatives
+have the same image, and the distinct projected support points off $Kp$ form
+the lines of a basis of the quotient. Thus the space contains at most $d$ support points.
+The $d$ largest available weights sum to
+$1+1+\sum_{j=2}^{d-1}2^j=M-2$, so $c_d=M-1$ is absent.
+\end{proof}
+
+For $r<k$, the common flat of \cite[Proposition~3.3, p.~9]{LLL}
+is therefore forced by the prescribed values. Take the span of all
+points of weight greater than one and any unit point. Its projective
+dimension is $k-r$, exactly $r-1$ occurrences lie outside it, and the
+kernels in Corollary~\ref{exist} realize all characters inside it.
+\paragraph{Verification.}
+In Lean,
+\href{https://github.com/the-omega-institute/trureturing/blob/f199baf2b08d99dcdd90af738c76e1e9272a2363/D5/S3/Geometry/FiniteGeometry/LiFullCharacter/FullSpectrumBound.lean}{\texttt{FullSpectrumBound.full\_spectrum\_bound}}
+proves Theorem~\ref{thm:main}. Its descent lemma takes $f=m-1$.
+The general step \eqref{eq:step} has a written proof.
+\par\noindent In \cite{G},
+\href{https://github.com/vexpaer/justsomepaper/blob/2314423773e70dd4e8acda1e1b3a5416191fbd7b/papers/rfcs-projective-systems/RFCSProjectiveSystems.lean}{\texttt{RFCS.conjecture1\_full\_characterization}}
+formalizes Corollary~\ref{exist} in projective coordinates.
+The budget argument and Theorem~\ref{unique} have written proofs.
+The accompanying Python program checks binary systems at the maximum
+size and one above for $(k,r)=(2,2),(2,1),(3,2),(3,1),(4,2)$.
+
+\begin{thebibliography}{9}
+\bibitem{A} Tim L. Alderson, \emph{A note on full weight spectrum codes},
+\href{https://doi.org/10.22108/toc.2019.112621.1584}{Trans. Comb. 8(3) (2019), 17--24}.
+The journal PDF uses this pagination.
+\href{https://zbmath.org/7276680}{Zbl 1463.94053} lists 15--22.
+See also \href{https://arxiv.org/abs/1807.11798v4}{arXiv:1807.11798v4}.
+\bibitem{G} Lean Formal Verification Research Project,
+\emph{Complete Resolution of the $r$-Full Character Spectrum Conjecture for Projective Systems}.
+Gemini-produced manuscript posted by Ximing Wang,
+\href{https://github.com/vexpaer/justsomepaper/releases/tag/rfcs-projective-systems-v1.0.0}{release v1.0.0}, 30 November 2026.
+\bibitem{HH} Abdelfattah Haily and Driss Harzalla,
+\emph{On the Automorphism Group of Distinct Weight Codes},
+\href{https://doi.org/10.4236/iim.2015.72008}{Intell. Inf. Manag. 7 (2015), 80--92}.
+\bibitem{H} Zixuan He, \emph{The sharp full-character-spectrum bound in finite
+projective geometry}, \href{https://worldresearchstate.com/research/papers/WRS-P002425/v/1/}{WRS-P002425-v1},
+3 December 2026. The \href{https://zenodo.org/records/24799292}{Zenodo record}
+was removed on 18 December 2026.
+\href{https://api.datacite.org/dois/10.5281/zenodo.24799291}{DataCite retains the metadata}.
+\bibitem{LLL} Shitao Li, Yang Li, and Gaojun Luo,
+\emph{Extremal character spectra of finite projective systems},
+\href{https://arxiv.org/abs/2610.42006v1}{arXiv:2610.42006v1} (2026).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
