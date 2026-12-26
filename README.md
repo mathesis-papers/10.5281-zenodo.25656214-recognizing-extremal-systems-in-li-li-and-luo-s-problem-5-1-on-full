@@ -5,13 +5,15 @@
 We extend the arbitrary-field solution of Li, Li, and Luo's Conjecture 1 and Problem 5.1 (arXiv:2610.42006v1, pp. 9 and 24) in the Gemini-produced manuscript posted by Ximing Wang on 30 November 2026 (Theorem 2.2). Over any field, a spanning multiset of n projective points of rank k with a full codimension-r character spectrum exists exactly when n-r+1 < 2^(k-r+1), for 1 ≤ r ≤ k ≤ n. At the largest such size, put d=k-r. We prove that the d+1 characters n-r+1-2^i for 0 ≤ i ≤ d force fullness and a basis with r unit weights and one weight 2^i for each 1 ≤ i ≤ d. For positive d, rank descent identifies a heaviest point whose removal preserves the test. For d ≥ 2 each prescribed character is indispensable.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25656215](https://doi.org/10.5281/zenodo.25656215)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25656214](https://doi.org/10.5281/zenodo.25656214)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [li-li-luo-full-projective-character-spectrum](https://mathesis-omega-research.apps.chrono-ai.fun/papers/li-li-luo-full-projective-character-spectrum?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/li-li-luo-full-projective-character-spectrum?version=3
+Haobo Ma, Wenlin Zhang (2026). Recognizing extremal systems in Li, Li, and Luo's Problem 5.1 on full character spectra. Mathesis, version 3. https://doi.org/10.5281/zenodo.25656215
 
 ## Statement progress
 
